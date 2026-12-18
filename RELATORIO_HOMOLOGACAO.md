@@ -7,9 +7,9 @@
 - Duplicados removidos: **58**
 - Excluídos pela curadoria: **153**
 - Religiosos bloqueados: **27**
-- Novos canais aprovados tecnicamente para homologação: **93**
-- Canais enviados para revisão manual: **13**
-- Links que falharam no teste: **109**
+- Novos canais aprovados tecnicamente para homologação: **96**
+- Canais enviados para revisão manual: **15**
+- Links que falharam no teste: **104**
 
 ## Regras atuais
 - A lista oficial atual é preservada integralmente.
