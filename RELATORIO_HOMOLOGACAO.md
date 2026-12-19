@@ -3,13 +3,13 @@
 **A playlist oficial não é alterada por esta automação.**
 
 - Produção preservada: **74 canais**
-- Entradas coletadas: **426**
-- Duplicados removidos: **58**
-- Excluídos pela curadoria: **153**
+- Entradas coletadas: **421**
+- Duplicados removidos: **57**
+- Excluídos pela curadoria: **152**
 - Religiosos bloqueados: **27**
-- Novos canais aprovados tecnicamente para homologação: **96**
-- Canais enviados para revisão manual: **15**
-- Links que falharam no teste: **104**
+- Novos canais aprovados tecnicamente para homologação: **95**
+- Canais enviados para revisão manual: **16**
+- Links que falharam no teste: **101**
 
 ## Regras atuais
 - A lista oficial atual é preservada integralmente.
@@ -27,5 +27,5 @@ As fontes agregam links publicamente acessíveis, mas isso não é garantia inde
 A fonte brasileira aumenta a chance de áudio em português, mas a M3U sozinha não garante dublagem/PT-BR.
 
 ## Fontes
-- iptv-org Brasil: 415 entradas
+- iptv-org Brasil: 410 entradas
 - Free-TV Brasil: 11 entradas
